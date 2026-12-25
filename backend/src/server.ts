@@ -15,7 +15,8 @@ const app = express();
 app.use(
     cors({
         origin: [
-            "https://mini-morning-brief-fmuoin2mm-pushpa20.vercel.app"
+            "https://mini-morning-brief-fmuoin2mm-pushpa20.vercel.app",
+            "https://mini-morning-brief-opal.vercel.app"
         ],
         methods: ["GET", "POST", "DELETE", "OPTIONS"],
         allowedHeaders: ["Content-Type", "Authorization"]
