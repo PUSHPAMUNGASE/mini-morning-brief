@@ -12,7 +12,15 @@ dotenv.config();
 
 const app = express();
 
-app.use(cors());
+app.use(
+    cors({
+        origin: [
+            "https://mini-morning-brief-fmuoin2mm-pushpa20.vercel.app"
+        ],
+        methods: ["GET", "POST", "DELETE", "OPTIONS"],
+        allowedHeaders: ["Content-Type", "Authorization"]
+    })
+);
 app.use(express.json());
 app.use("/brief", briefRoutes);
 app.use("/instruments", instrumentRoutes);
